@@ -1,1 +1,1613 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0C2C91">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Buzz Youth Fest - Sabtu, 16 Januari 2027 di Stadion Gelora Sriwijaya, Palembang.">
+<meta property="og:title" content="Buzz Youth Fest - Palembang 2027">
+<meta property="og:description" content="Buzz Youth Fest. Sabtu, 16 Januari 2027 di Stadion Gelora Sriwijaya, Palembang.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="banner.png">
+<meta property="og:image:alt" content="Banner Buzz Youth Fest Palembang 2027">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<!-- ⚡ Optimasi LCP: preload gambar hero -->
+<link rel="preload" as="image" href="banner.png" fetchpriority="high">
+<title>Buzz Youth Fest - Palembang 2027</title>
+<style>
+:root{
+    --bg-base:#F7F8FC;
+
+    --ink-900:#121318;
+
+    --brand-900:#0C2C91;
+
+    --brand-500:#3160F4;
+
+    --brand-100:#DCE7FF;
+    --gold-1:#FDF5A6;
+    --gold-2:#FCE28A;
+    --gold-3:#D4AF37;
+    --gold-4:#AA771C;
+    --line:#E5E7EB;
+    --line-soft:#EEF1F6;
+    --shadow-sm:0 2px 8px rgba(18,19,24,.04);
+    --shadow-md:0 8px 24px rgba(18,19,24,.06);
+
+    --ease-out:cubic-bezier(.16,1,.3,1);
+    --ease-spring:cubic-bezier(.34,1.56,.64,1);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    -webkit-tap-highlight-color:transparent;
+}
+
+html{
+    scroll-padding-top:calc(130px + env(safe-area-inset-top));
+    scroll-behavior:smooth;
+}
+
+body{
+    padding-bottom:calc(96px + env(safe-area-inset-bottom));
+    background:
+        radial-gradient(1100px 600px at 100% -10%, rgba(49,96,244,.10), transparent 60%),
+        radial-gradient(900px 500px at -10% 30%, rgba(212,175,55,.07), transparent 55%),
+        radial-gradient(800px 800px at 110% 110%, rgba(12,44,145,.08), transparent 55%),
+        var(--bg-base);
+    color:var(--ink-900);
+    min-height:100vh;
+    overflow-x:hidden;
+    position:relative;
+}
+
+body.lb-lock{ overflow:hidden; }
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background-image:
+        linear-gradient(rgba(18,19,24,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(18,19,24,.025) 1px, transparent 1px);
+    background-size:46px 46px;
+    pointer-events:none;
+    z-index:0;
+    mask-image:radial-gradient(circle at 50% 30%, #000 0%, transparent 80%);
+    -webkit-mask-image:radial-gradient(circle at 50% 30%, #000 0%, transparent 80%);
+}
+
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible{
+    outline:3px solid var(--brand-500);
+    outline-offset:3px;
+    border-radius:8px;
+}
+
+.container{
+    width:100%;
+    max-width:480px;
+    margin:0 auto;
+    background:linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 78%, #F7F8FC 100%);
+    min-height:100vh;
+    box-shadow:0 0 60px rgba(12,44,145,.10), 0 0 0 1px rgba(18,19,24,.02);
+    position:relative;
+    z-index:1;
+    /* 🐛 FIX: overflow:hidden mematikan position:sticky pada topbar & tabs.
+       overflow:clip tetap memotong dekorasi tapi TIDAK membuat scroll-container,
+       sehingga sticky kembali berfungsi. Browser lama aman pakai fallback hidden. */
+    overflow:hidden;
+    overflow:clip;
+}
+
+.container::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    height:320px;
+    background:linear-gradient(180deg, rgba(12,44,145,.06) 0%, transparent 100%);
+    pointer-events:none;
+    z-index:0;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 18px;
+    position:sticky;
+    top:0;
+    background:
+        linear-gradient(135deg, rgba(12,44,145,.96) 0%, rgba(30,64,200,.92) 100%);
+    z-index:1000;
+    box-shadow:0 8px 28px rgba(12,44,145,.28);
+    overflow:hidden;
+}
+
+.topbar::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        radial-gradient(80px 40px at 12% 50%, rgba(212,175,55,.18), transparent 60%),
+        radial-gradient(120px 60px at 95% 50%, rgba(255,255,255,.10), transparent 60%);
+    pointer-events:none;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    position:relative;
+    z-index:1;
+}
+
+.logo-img{
+    width:38px;
+    height:38px;
+    border-radius:10px;
+    object-fit:cover;
+    box-shadow:0 6px 14px rgba(0,0,0,.25), 0 0 0 1.5px rgba(255,255,255,.12) inset;
+    transition:transform .3s var(--ease-spring);
+}
+
+.logo:hover .logo-img{
+    transform:rotate(-6deg) scale(1.06);
+}
+
+.logo-text{
+    font-size:22px;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    background:linear-gradient(135deg, var(--gold-1) 0%, var(--gold-2) 25%, var(--gold-3) 50%, var(--gold-4) 70%, var(--gold-1) 100%);
+    background-size:200% auto;
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    filter:drop-shadow(0 2px 3px rgba(0,0,0,.4));
+    animation:goldShimmer 6s linear infinite;
+}
+
+@keyframes goldShimmer{
+    to{ background-position:200% center; }
+}
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    position:relative;
+    z-index:1;
+}
+
+.nav-btn{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.16);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    transition:all .25s var(--ease-out);
+    color:#FFFFFF;
+    font-weight:600;
+    font-size:12px;
+    -webkit-backdrop-filter:blur(8px);
+    backdrop-filter:blur(8px);
+    position:relative;
+    overflow:hidden;
+    touch-action:manipulation;
+    -webkit-user-select:none;
+    user-select:none;
+}
+
+.nav-btn::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:radial-gradient(circle at 50% 0%, rgba(255,255,255,.30), transparent 70%);
+    opacity:0;
+    transition:opacity .25s ease;
+}
+
+.nav-btn:hover{
+    background:rgba(255,255,255,.18);
+    transform:translateY(-2px);
+    box-shadow:0 6px 16px rgba(0,0,0,.20);
+    border-color:rgba(255,255,255,.28);
+}
+.nav-btn:hover::before{ opacity:1; }
+.nav-btn:active{ transform:scale(.94); }
+
+.nav-btn svg{
+    width:18px;
+    height:18px;
+    stroke:#FFFFFF;
+    fill:none;
+    stroke-width:2;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+    position:relative;
+    z-index:1;
+}
+
+.lang-btn{
+    width:auto;
+    padding:0 14px;
+    gap:6px;
+}
+
+.lang-flag{ font-size:14px; line-height:1; }
+
+.banner-wrap{
+    padding:22px 20px 0;
+    position:relative;
+    z-index:2;
+}
+
+.banner-wrap::before{
+    content:"";
+    position:absolute;
+    inset:22px 20px 0;
+    border-radius:18px;
+    background:linear-gradient(135deg, rgba(12,44,145,.18), rgba(212,175,55,.18));
+    filter:blur(24px);
+    opacity:.7;
+    z-index:-1;
+}
+
+.banner-img{
+    width:100%;
+    /* 🐛 FIX: sebelumnya 440/1 yang membuat banner tergencet jadi garis tipis */
+    aspect-ratio:440 / 220;
+    object-fit:cover;
+    height:auto;
+    border-radius:18px;
+    display:block;
+    box-shadow:0 18px 40px rgba(18,19,24,.14), 0 0 0 1px rgba(255,255,255,.40) inset;
+    transition:transform .6s var(--ease-out);
+}
+
+.banner-wrap:hover .banner-img{
+    transform:scale(1.012);
+}
+
+.content{
+    padding:24px 20px;
+    position:relative;
+    z-index:2;
+}
+
+.badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:7px 14px;
+    background:linear-gradient(135deg, var(--brand-100) 0%, #EAF0FF 100%);
+    color:var(--brand-900);
+    font-weight:700;
+    font-size:12px;
+    border-radius:999px;
+    margin-bottom:16px;
+    border:1px solid rgba(49,96,244,.18);
+    box-shadow:0 4px 14px rgba(49,96,244,.10);
+    position:relative;
+    overflow:hidden;
+    animation:badgePulse 3s ease-in-out infinite;
+}
+
+@keyframes badgePulse{
+    0%,100%{ box-shadow:0 4px 14px rgba(49,96,244,.10); }
+    50%{ box-shadow:0 4px 24px rgba(49,96,244,.22); }
+}
+
+.badge::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-50%;
+    width:50%;
+    height:100%;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent);
+    animation:badgeShine 4.5s ease-in-out infinite;
+}
+
+@keyframes badgeShine{
+    0%{ left:-50%; }
+    60%,100%{ left:120%; }
+}
+
+.badge svg{
+    width:14px;
+    height:14px;
+    fill:#D90000;
+    position:relative;
+    z-index:1;
+}
+
+.title{
+    font-size:25px;
+    font-weight:800;
+    margin-bottom:22px;
+    line-height:1.3;
+    color:var(--ink-900);
+    letter-spacing:-.3px;
+    background:linear-gradient(180deg, #1A1C24 0%, #2A2C36 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    position:relative;
+}
+
+.section-title{
+    font-size:17px;
+    font-weight:800;
+    margin-bottom:18px;
+    color:var(--ink-900);
+    display:flex;
+    align-items:center;
+    gap:12px;
+    position:relative;
+}
+
+.section-title::before{
+    content:'';
+    width:5px;
+    height:20px;
+    background:linear-gradient(180deg, var(--brand-500), var(--brand-900));
+    border-radius:3px;
+    display:block;
+    box-shadow:0 0 12px rgba(49,96,244,.45);
+}
+
+.detail{
+    display:flex;
+    gap:16px;
+    margin-bottom:16px;
+    align-items:center;
+}
+
+.icon{
+    width:46px;
+    height:46px;
+    background:linear-gradient(135deg, var(--brand-100) 0%, #F0F4FF 100%);
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+    border:1px solid rgba(49,96,244,.12);
+    box-shadow:0 6px 14px rgba(49,96,244,.10), 0 0 0 4px rgba(220,231,255,.30);
+    transition:transform .3s var(--ease-spring);
+}
+
+.detail:hover .icon{
+    transform:translateY(-2px) rotate(-4deg);
+}
+
+.icon svg{
+    width:22px;
+    height:22px;
+    stroke:var(--brand-900);
+    fill:none;
+    stroke-width:2;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+.detail-text{
+    font-size:14px;
+    font-weight:600;
+    line-height:1.5;
+    color:var(--ink-900);
+}
+
+.label{
+    color:var(--ink-900);
+    opacity:.5;
+    font-size:12px;
+    font-weight:700;
+    margin-top:26px;
+    margin-bottom:14px;
+    text-transform:uppercase;
+    letter-spacing:.9px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.label::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:linear-gradient(90deg, rgba(18,19,24,.10), transparent);
+}
+
+.organizer{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:24px;
+    background:linear-gradient(135deg, #FFFFFF 0%, #F7F8FC 100%);
+    padding:14px;
+    border-radius:14px;
+    border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+    transition:all .3s var(--ease-out);
+    position:relative;
+    overflow:hidden;
+}
+
+.organizer::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:4px;
+    height:100%;
+    background:linear-gradient(180deg, var(--brand-500), var(--gold-3));
+    opacity:0;
+    transition:opacity .3s ease;
+}
+
+.organizer:hover{
+    box-shadow:var(--shadow-md);
+    transform:translateY(-2px);
+    border-color:rgba(49,96,244,.25);
+}
+
+.organizer:hover::before{ opacity:1; }
+
+.organizer-logo-img{
+    width:44px;
+    height:44px;
+    border-radius:10px;
+    object-fit:cover;
+    flex-shrink:0;
+    box-shadow:0 4px 10px rgba(18,19,24,.12);
+}
+
+.organizer-name{
+    font-size:15px;
+    font-weight:700;
+    color:var(--ink-900);
+}
+
+.social{
+    display:flex;
+    gap:12px;
+    margin-bottom:28px;
+}
+
+.social-btn{
+    background:linear-gradient(135deg, #FFFFFF 0%, #FAFBFE 100%);
+    color:var(--ink-900);
+    padding:12px 16px;
+    border-radius:12px;
+    font-weight:600;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    font-size:13px;
+    flex:1;
+    justify-content:center;
+    transition:all .3s var(--ease-out);
+    border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+    position:relative;
+    overflow:hidden;
+    touch-action:manipulation;
+}
+
+.social-btn::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    opacity:0;
+    transition:opacity .3s ease;
+}
+
+.social-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 24px rgba(18,19,24,.08);
+}
+
+.social-btn:hover::before{ opacity:.06; }
+
+.social-badge{
+    width:30px;
+    height:30px;
+    border-radius:8px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+    position:relative;
+    transition:transform .3s var(--ease-spring);
+}
+
+.social-btn:hover .social-badge{ transform:scale(1.12) rotate(4deg); }
+
+.social-badge svg{ width:17px; height:17px; }
+
+.badge-instagram{
+    background:radial-gradient(circle at 30% 107%, #FDF497 0%, #FDF497 5%, #FD5949 45%, #D6249F 60%, #285AEB 90%);
+    box-shadow:0 3px 10px rgba(214,36,159,.30);
+}
+
+.badge-tiktok{
+    background:#010101;
+    box-shadow:0 3px 10px rgba(0,0,0,.28);
+}
+
+.social-btn.social-instagram:hover{
+    border-color:#D6249F;
+    color:#D6249F;
+    box-shadow:0 8px 22px rgba(214,36,159,.16);
+}
+
+.social-btn.social-instagram:hover::before{
+    background:linear-gradient(135deg, #FD5949, #D6249F);
+    opacity:.08;
+}
+
+.social-btn.social-tiktok:hover{
+    border-color:#121318;
+    color:#121318;
+    box-shadow:0 8px 22px rgba(18,19,24,.14);
+}
+
+.social-btn.social-tiktok:hover::before{
+    background:#010101;
+    opacity:.06;
+}
+
+.tabs{
+    display:flex;
+    gap:24px;
+    border-bottom:2px solid var(--line-soft);
+    margin-bottom:24px;
+    position:sticky;
+    top:68px;
+    background:rgba(255,255,255,.85);
+    -webkit-backdrop-filter:blur(14px);
+    backdrop-filter:blur(14px);
+    z-index:900;
+    padding-top:10px;
+    overflow-x:auto;
+    scrollbar-width:none;
+}
+
+.tabs::-webkit-scrollbar{ display:none; }
+
+.tab{
+    padding-bottom:12px;
+    font-size:14px;
+    font-weight:700;
+    cursor:pointer;
+    color:var(--ink-900);
+    opacity:.5;
+    transition:all .25s var(--ease-out);
+    white-space:nowrap;
+    text-decoration:none;
+    display:block;
+    position:relative;
+    touch-action:manipulation;
+}
+
+.tab::after{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:-2px;
+    height:3px;
+    background:linear-gradient(90deg, var(--brand-500), var(--brand-900));
+    border-radius:3px 3px 0 0;
+    transform:scaleX(0);
+    transform-origin:left center;
+    transition:transform .35s var(--ease-spring);
+    box-shadow:0 0 10px rgba(49,96,244,.45);
+}
+
+.tab.active,
+.tab:hover{
+    color:var(--ink-900);
+    opacity:1;
+}
+
+.tab.active::after{ transform:scaleX(1); }
+
+.content-section{
+    margin-top:24px;
+    scroll-margin-top:130px;
+}
+
+h2{
+    font-size:17px;
+    font-weight:800;
+    margin-bottom:14px;
+    color:var(--ink-900);
+    position:relative;
+    padding-left:14px;
+}
+
+h2::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:4px;
+    bottom:4px;
+    width:5px;
+    background:linear-gradient(180deg, var(--brand-500), var(--brand-900));
+    border-radius:3px;
+    box-shadow:0 0 10px rgba(49,96,244,.35);
+}
+
+.description{
+    font-size:14px;
+    line-height:1.8;
+    color:var(--ink-900);
+    opacity:.85;
+    background:linear-gradient(135deg, #FFFFFF 0%, #F7F8FC 100%);
+    padding:18px;
+    border-radius:14px;
+    border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+}
+
+.description p{ margin-bottom:12px; }
+.description p:last-child{ margin-bottom:0; }
+.description b{ color:var(--brand-900); font-weight:800; }
+
+.terms{
+    font-size:14px;
+    line-height:1.8;
+    padding-left:20px;
+    color:var(--ink-900);
+    opacity:.85;
+    background:linear-gradient(135deg, #FFFFFF 0%, #F7F8FC 100%);
+    padding:20px 20px 20px 36px;
+    border-radius:14px;
+    border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+}
+
+.terms li{ margin-bottom:12px; padding-left:6px; }
+.terms li::marker{ color:var(--brand-500); font-weight:800; }
+.terms ul{ margin-top:8px; padding-left:20px; }
+.terms ul li{ margin-bottom:6px; list-style-type:disc; }
+.terms ul li::marker{ color:var(--ink-900); opacity:.35; }
+
+.agreement-box{
+    font-weight:700;
+    line-height:1.65;
+    font-size:12px;
+    margin-top:24px;
+    padding:18px 20px;
+    background:
+        linear-gradient(135deg, rgba(12,44,145,.04) 0%, rgba(212,175,55,.04) 100%);
+    border:1px solid var(--line);
+    border-left:5px solid var(--brand-900);
+    border-radius:12px;
+    color:var(--ink-900);
+    position:relative;
+    overflow:hidden;
+}
+
+.agreement-box::before{
+    content:"";
+    position:absolute;
+    top:-30px;
+    right:-30px;
+    width:120px;
+    height:120px;
+    background:radial-gradient(circle, rgba(212,175,55,.15), transparent 65%);
+    pointer-events:none;
+}
+
+.facilities-grid{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:12px;
+}
+
+.facility-item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background:linear-gradient(135deg, #FFFFFF 0%, #F7F8FC 100%);
+    padding:14px;
+    border-radius:14px;
+    border:1px solid var(--line);
+    font-size:13px;
+    font-weight:700;
+    color:var(--ink-900);
+    transition:all .3s var(--ease-out);
+    position:relative;
+    overflow:hidden;
+}
+
+.facility-item::after{
+    content:"";
+    position:absolute;
+    top:0;
+    right:0;
+    width:60px;
+    height:60px;
+    background:radial-gradient(circle at top right, rgba(49,96,244,.10), transparent 70%);
+    opacity:0;
+    transition:opacity .3s ease;
+}
+
+.facility-item:hover{
+    transform:translateY(-3px);
+    border-color:rgba(49,96,244,.30);
+    box-shadow:0 12px 24px rgba(49,96,244,.10);
+}
+
+.facility-item:hover::after{ opacity:1; }
+
+.facility-icon{
+    width:40px;
+    height:40px;
+    background:linear-gradient(135deg, var(--brand-100) 0%, #EAF0FF 100%);
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+    box-shadow:0 4px 10px rgba(49,96,244,.12), 0 0 0 3px rgba(220,231,255,.35);
+    transition:transform .3s var(--ease-spring);
+}
+
+.facility-item:hover .facility-icon{ transform:scale(1.08) rotate(-4deg); }
+
+.facility-icon svg{
+    width:20px;
+    height:20px;
+    stroke:var(--brand-900);
+    fill:none;
+    stroke-width:2;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+.footer-section{
+    text-align:center;
+    padding:50px 20px 30px;
+    margin-top:30px;
+    border-top:1px solid var(--line-soft);
+    position:relative;
+    background:radial-gradient(circle at 50% 0%, rgba(49,96,244,.06), transparent 60%);
+}
+
+.footer-logo{
+    width:56px;
+    height:56px;
+    border-radius:14px;
+    margin-bottom:14px;
+    box-shadow:0 8px 20px rgba(18,19,24,.12), 0 0 0 4px rgba(255,255,255,.6);
+    transition:transform .4s var(--ease-spring);
+}
+
+.footer-section:hover .footer-logo{ transform:scale(1.08) rotate(-4deg); }
+
+.footer-brand{
+    font-size:32px;
+    font-weight:900;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    background:linear-gradient(135deg, var(--gold-1) 0%, var(--gold-2) 30%, var(--gold-3) 50%, var(--gold-4) 60%, var(--gold-1) 100%);
+    background-size:200% auto;
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    filter:drop-shadow(0 3px 4px rgba(0,0,0,.2));
+    margin-bottom:4px;
+    animation:goldShimmer 6s linear infinite;
+}
+
+.footer-domain{
+    font-size:12px;
+    color:var(--brand-900);
+    font-weight:700;
+    margin-top:-2px;
+    margin-bottom:8px;
+    letter-spacing:1px;
+}
+
+.footer-section p{
+    font-size:13px;
+    color:var(--ink-900);
+    opacity:.6;
+    margin-top:4px;
+}
+
+.footer-contact{
+    margin-top:20px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.footer-contact a{
+    font-size:14px;
+    color:var(--ink-900);
+    text-decoration:none;
+    font-weight:600;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:10px 16px;
+    border-radius:10px;
+    background:linear-gradient(135deg, #FFFFFF 0%, #F7F8FC 100%);
+    border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+    transition:all .25s var(--ease-out);
+    touch-action:manipulation;
+}
+
+.footer-contact a:hover{
+    color:var(--brand-500);
+    border-color:rgba(49,96,244,.30);
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(49,96,244,.12);
+}
+
+.footer-contact svg{
+    width:16px;
+    height:16px;
+    stroke:var(--brand-500);
+    fill:none;
+    stroke-width:2;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+.footer-copyright{
+    margin-top:28px;
+    font-size:12px;
+    color:var(--ink-900);
+    opacity:.4;
+    padding-top:18px;
+    border-top:1px dashed var(--line);
+}
+
+.sticky{
+    position:fixed;
+    left:0;
+    right:0;
+    bottom:0;
+    padding:14px 20px calc(14px + env(safe-area-inset-bottom));
+    background:rgba(255,255,255,.92);
+    -webkit-backdrop-filter:blur(16px) saturate(180%);
+    backdrop-filter:blur(16px) saturate(180%);
+    border-top:1px solid var(--line);
+    box-shadow:0 -10px 40px rgba(18,19,24,.08);
+    z-index:998;
+}
+
+.sticky::before{
+    content:"";
+    position:absolute;
+    top:-1px;
+    left:20%;
+    right:20%;
+    height:1px;
+    background:linear-gradient(90deg, transparent, var(--brand-500), transparent);
+    opacity:.6;
+}
+
+.ticket-box{
+    background:linear-gradient(135deg, #FFFFFF 0%, #FAFBFE 100%);
+    padding:10px 10px 10px 20px;
+    border-radius:16px;
+    box-shadow:0 8px 24px rgba(18,19,24,.08), 0 0 0 1px var(--line);
+    max-width:440px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    position:relative;
+    overflow:hidden;
+}
+
+.ticket-box::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    height:3px;
+    background:linear-gradient(90deg, var(--brand-500), var(--gold-3), var(--brand-500));
+    background-size:200% auto;
+    animation:ticketShine 3.5s linear infinite;
+}
+
+@keyframes ticketShine{
+    to{ background-position:200% center; }
+}
+
+.ticket-box::after{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:300px;
+    height:300px;
+    background:radial-gradient(circle, rgba(49,96,244,.08), transparent 60%);
+    transform:translate(-50%, -50%);
+    pointer-events:none;
+}
+
+.price-info{
+    display:flex;
+    flex-direction:column;
+    line-height:1.2;
+    text-align:left;
+    position:relative;
+    z-index:1;
+}
+
+.price-label{
+    font-size:11px;
+    color:var(--ink-900);
+    opacity:.6;
+    font-weight:600;
+}
+
+.price{
+    font-size:20px;
+    font-weight:800;
+    background:linear-gradient(135deg, var(--brand-900) 0%, var(--brand-500) 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    letter-spacing:-.3px;
+}
+
+.buy-btn{
+    border:none;
+    background:linear-gradient(135deg, var(--brand-500) 0%, var(--brand-900) 100%);
+    color:#FFFFFF;
+    font-size:14px;
+    font-weight:700;
+    padding:14px 32px;
+    border-radius:11px;
+    cursor:pointer;
+    box-shadow:0 8px 22px rgba(49,96,244,.40), 0 0 0 1px rgba(255,255,255,.12) inset;
+    transition:all .25s var(--ease-out);
+    white-space:nowrap;
+    flex-shrink:0;
+    text-decoration:none;
+    position:relative;
+    overflow:hidden;
+    z-index:1;
+    touch-action:manipulation;
+    -webkit-user-select:none;
+    user-select:none;
+}
+
+.buy-btn::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-60%;
+    width:50%;
+    height:100%;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent);
+    transition:left .6s var(--ease-out);
+}
+
+.buy-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 30px rgba(49,96,244,.50), 0 0 0 1px rgba(255,255,255,.12) inset;
+}
+
+.buy-btn:hover::before{ left:120%; }
+.buy-btn:active{ transform:scale(.97); }
+
+.reveal{
+    opacity:0;
+    transform:translateY(24px);
+    transition:opacity .7s var(--ease-out), transform .7s var(--ease-out);
+}
+
+.reveal.is-visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.reveal[data-delay="1"]{ transition-delay:.08s; }
+.reveal[data-delay="2"]{ transition-delay:.16s; }
+.reveal[data-delay="3"]{ transition-delay:.24s; }
+
+@media (max-width: 480px){
+    .container{ box-shadow:none; }
+    .title{ font-size:22px; }
+    .tabs{ gap:18px; }
+    .tab{ font-size:13px; }
+    .facilities-grid{ grid-template-columns:1fr; }
+    .buy-btn{ padding:12px 26px; font-size:13px; }
+    .price{ font-size:18px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+    *,
+    *::before,
+    *::after{
+        transition-duration:.01ms !important;
+        animation-duration:.01ms !important;
+        animation-iteration-count:1 !important;
+        scroll-behavior:auto !important;
+    }
+    .reveal{ opacity:1; transform:none; }
+}
+
+.layout-card{
+    background:linear-gradient(135deg,#FFFFFF 0%,#F7F8FC 100%);
+    padding:12px;
+    border-radius:16px;
+    border:1px solid var(--line);
+    box-shadow:0 8px 24px rgba(18,19,24,.08);
+    overflow:hidden;
+}
+
+.layout-img{
+    width:100%;
+    min-height:120px;
+    object-fit:contain;
+    height:auto;
+    display:block;
+    border-radius:10px;
+    /* 🐛 FIX: cursor zoom-in kini didukung fitur lightbox sungguhan */
+    cursor:zoom-in;
+    -webkit-user-drag:none;
+    user-select:none;
+    transition:transform .35s var(--ease-out);
+}
+
+.layout-card:hover .layout-img{ transform:scale(1.02); }
+
+/* ===== LIGHTBOX ZOOM (fitur baru untuk layout.jpg) ===== */
+.lightbox{
+    position:fixed;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:56px 20px 28px;
+    background:rgba(10,16,34,.90);
+    -webkit-backdrop-filter:blur(12px) saturate(140%);
+    backdrop-filter:blur(12px) saturate(140%);
+    z-index:2000;
+    opacity:0;
+    visibility:hidden;
+    transition:opacity .28s var(--ease-out), visibility 0s linear .28s;
+}
+
+.lightbox.open{
+    opacity:1;
+    visibility:visible;
+    transition:opacity .28s var(--ease-out);
+}
+
+.lightbox img{
+    max-width:min(94vw, 980px);
+    max-height:84vh;
+    width:auto;
+    height:auto;
+    border-radius:14px;
+    background:#FFFFFF;
+    box-shadow:0 30px 90px rgba(0,0,0,.55);
+    transform:scale(.94) translateY(12px);
+    transition:transform .35s var(--ease-spring);
+}
+
+.lightbox.open img{ transform:none; }
+
+.lb-close{
+    position:absolute;
+    top:calc(14px + env(safe-area-inset-top));
+    right:16px;
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,.25);
+    background:rgba(255,255,255,.12);
+    color:#FFFFFF;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+    transition:background .25s ease, transform .25s var(--ease-spring);
+    touch-action:manipulation;
+}
+
+.lb-close:hover{ background:rgba(255,255,255,.22); transform:rotate(90deg); }
+.lb-close svg{ width:20px; height:20px; stroke:#FFF; fill:none; stroke-width:2; stroke-linecap:round; }
+
+.lb-hint{
+    position:absolute;
+    bottom:calc(16px + env(safe-area-inset-bottom));
+    left:0;
+    right:0;
+    text-align:center;
+    color:rgba(255,255,255,.75);
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.4px;
+}
+</style>
+<!-- 🐛 FIX: tanpa JS konten reveal tetap tampil -->
+<noscript>
+    <style>
+        .reveal{ opacity:1 !important; transform:none !important; }
+        .layout-img{ cursor:default; }
+    </style>
+</noscript>
+<!-- ⚡ SEO: Structured Data Event (schema.org) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Buzz Youth Fest",
+  "startDate": "2027-01-16",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "image": ["banner.png"],
+  "description": "Buzz Youth Fest hadir di Palembang dengan Sheila On 7, Kahitna, Maliq & D'Essentials, Perunggu, Vierratale, dan Pamungkas.",
+  "location": {
+    "@type": "Place",
+    "name": "Stadion Gelora Sriwijaya",
+    "address": { "@type": "PostalAddress", "addressLocality": "Palembang", "addressCountry": "ID" }
+  },
+  "performer": [
+    { "@type": "MusicGroup", "name": "Sheila On 7" },
+    { "@type": "MusicGroup", "name": "Kahitna" },
+    { "@type": "MusicGroup", "name": "Maliq & D'Essentials" },
+    { "@type": "MusicGroup", "name": "Perunggu" },
+    { "@type": "MusicGroup", "name": "Vierratale" },
+    { "@type": "MusicGroup", "name": "Pamungkas" }
+  ],
+  "organizer": { "@type": "Organization", "name": "hecticcreative" },
+  "offers": {
+    "@type": "Offer",
+    "price": "300000",
+    "priceCurrency": "IDR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://buzzouthfest.com"
+  },
+  "url": "https://buzzouthfest.com"
+}
+</script>
+</head>
+<body>
+
+<div class="container">
+
+    <header class="topbar">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="ETATIX" class="logo-img">
+            <span class="logo-text">ETATIX</span>
+        </a>
+        <nav class="nav-actions" aria-label="Navigasi utama">
+            <button type="button" class="nav-btn lang-btn" aria-label="Ganti Bahasa">
+                <span class="lang-flag" aria-hidden="true">🇮🇩</span> ID
+            </button>
+            <button type="button" class="nav-btn" aria-label="Cari">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+            <button type="button" class="nav-btn" aria-label="Menu">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+        </nav>
+    </header>
+
+    <div class="banner-wrap reveal">
+        <!-- 🐛 FIX: pasangan width/height mencegah layout shift -->
+        <img class="banner-img" src="banner.png" alt="Buzz Youth Fest" fetchpriority="high" decoding="async" width="880" height="440">
+    </div>
+
+    <main class="content">
+
+        <div class="badge reveal" data-delay="1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            Musik & Festival
+        </div>
+        <h1 class="title reveal" data-delay="1">Buzz Youth Fest</h1>
+
+        <div class="section-title reveal" data-delay="2">Detail Acara</div>
+
+        <div class="detail reveal" data-delay="2">
+            <div class="icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <div class="detail-text">16 Januari 2027</div>
+        </div>
+        <div class="detail reveal" data-delay="3">
+            <div class="icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="detail-text">Waktu acara belum tercantum pada materi</div>
+        </div>
+        <div class="detail reveal" data-delay="3">
+            <div class="icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="detail-text">Stadion Gelora Sriwijaya, Palembang</div>
+        </div>
+
+        <div class="label">Penyelenggara</div>
+        <div class="organizer reveal">
+            <img src="logo-promotor.png" alt="Logo hecticcreative" class="organizer-logo-img" loading="lazy" decoding="async">
+            <div class="organizer-name">hecticcreative</div>
+        </div>
+
+        <div class="label">Media Sosial</div>
+        <div class="social">
+            <a href="#" class="social-btn social-instagram reveal" data-delay="1">
+                <span class="social-badge badge-instagram" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                </span>
+                Instagram
+            </a>
+            <a href="#" class="social-btn social-tiktok reveal" data-delay="2">
+                <span class="social-badge badge-tiktok" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.73 2.89 2.89 0 0 1 2.31-4.24 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" fill="#25F4EE" transform="translate(-1.1, 0)"/>
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.73 2.89 2.89 0 0 1 2.31-4.24 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" fill="#FE2C55" transform="translate(1.1, 0)"/>
+                        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.73 2.89 2.89 0 0 1 2.31-4.24 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" fill="#FFFFFF"/>
+                    </svg>
+                </span>
+                TikTok
+            </a>
+        </div>
+
+        <div class="tabs" role="navigation" aria-label="Navigasi bagian cepat">
+            <a href="#deskripsi" class="tab active" aria-current="location">Deskripsi</a>
+            <a href="#layout" class="tab">Layout</a>
+            <a href="#syarat" class="tab">Syarat & Ketentuan</a>
+            <a href="#fasilitas" class="tab">Fasilitas</a>
+        </div>
+
+        <section id="deskripsi" class="content-section">
+            <h2>Deskripsi</h2>
+            <div class="description">
+                <p><b>BUZZ YOUTH FEST — PALEMBANG 2027</b></p>
+                <p><b>Sheila On 7, Kahitna, Maliq &amp; D'Essentials, Perunggu, Vierratale &amp; Pamungkas</b></p>
+                <p>
+                    Buzz Youth Fest hadir di Palembang pada Sabtu, 16 Januari 2027 di Stadion Gelora Sriwijaya.
+                    Festival ini menghadirkan enam nama utama dari skena musik Indonesia dalam satu perayaan musik untuk generasi muda.
+                </p>
+                <p>
+                    Line-up yang tercantum pada materi acara adalah Sheila On 7, Kahitna, Maliq &amp; D'Essentials,
+                    Perunggu, Vierratale, dan Pamungkas.
+                </p>
+            </div>
+        </section>
+
+        <section id="layout" class="content-section">
+            <h2>Layout Venue</h2>
+            <div class="layout-card" id="layoutTrigger" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Perbesar layout venue">
+                <img src="layout.jpg" alt="Layout Venue Buzz Youth Fest" class="layout-img" loading="lazy" decoding="async" draggable="false">
+            </div>
+        </section>
+
+        <section id="syarat" class="content-section">
+            <h2>Syarat & Ketentuan</h2>
+            <ol class="terms">
+                <li>Tiket/Entry Pass yang valid adalah yang dibeli melalui buzzouthfest.com.</li>
+                <li>Satu tiket berlaku untuk satu orang.</li>
+                <li>Ibu hamil tidak diperbolehkan masuk ke area venue demi keselamatan dan kenyamanan.</li>
+                <li>Panitia dan Promotor tidak bertanggung jawab/tidak ada penggantian kerugian atas pembelian tiket acara melalui calo/tempat/kanal/platform yang bukan mitra resmi penjualan tiket "Buzz Youth Fest".</li>
+                <li>Tiket yang hilang atau dicuri tidak akan diganti atau diterbitkan ulang, meskipun pemilik tiket memiliki bukti pembelian yang sah.</li>
+                <li>Harap membawa kartu ID asli dan e-Ticket dari buzzouthfest.com saat melakukan penukaran tiket.</li>
+                <li>Panitia acara, Promotor, dan Pengisi Acara tidak bertanggung jawab atas biaya transportasi atau akomodasi yang telah dikeluarkan penonton.</li>
+                <li>Dalam keadaan kahar seperti bencana alam, kerusuhan, perang, wabah, dan keadaan darurat lainnya, panitia berhak mengubah atau membatalkan acara tanpa penggantian biaya tiket.</li>
+                <li>Panitia berhak mengubah jadwal, susunan acara, dan line-up tanpa pemberitahuan sebelumnya.</li>
+                <li>Tiket yang sudah dibeli menjadi tanggung jawab pemilik tiket serta tidak dapat diuangkan kembali (no refund).</li>
+                <li>Tiket hanya berlaku untuk satu kali masuk (tidak berlaku untuk re-entry/masuk kembali).</li>
+                <li>Kami menyarankan agar para penonton menggunakan transportasi online saat datang ke venue.</li>
+                <li>Promotor berhak menolak tiket yang tidak valid dan melakukan tindakan hukum terhadap pemalsuan tiket.</li>
+                <li>Barang yang tidak diperbolehkan dibawa:
+                    <ul>
+                        <li>Makanan dan minuman dari luar</li>
+                        <li>Kamera profesional</li>
+                        <li>Tongsis (Tongkat Selfie)</li>
+                        <li>Laser pointer</li>
+                        <li>Rokok, vape, dan produk tembakau lainnya</li>
+                        <li>Bahan mudah terbakar, senjata tajam/api, dan benda berbahaya lainnya</li>
+                        <li>Tas berukuran besar (lebih dari A4)</li>
+                    </ul>
+                </li>
+                <li>Pihak panitia berhak menyita barang terlarang yang ditemukan saat pemeriksaan keamanan.</li>
+                <li>Dilarang membuat kerusuhan dalam situasi apapun di area venue Buzz Youth Fest.</li>
+                <li>Peserta yang berusia di bawah 17 (tujuh belas) tahun wajib didampingi oleh orang tua atau wali yang telah memiliki tiket yang sah, dan keselamatan serta kenyamanannya sepenuhnya menjadi tanggung jawab pendamping selama acara berlangsung.</li>
+                <li>Pembelian tiket dianggap sah setelah proses pembayaran dinyatakan berhasil dan e-Ticket diterbitkan oleh sistem buzzouthfest.com. Bukti pembayaran yang belum terverifikasi tidak dapat digunakan sebagai izin masuk ke area venue.</li>
+                <li>Dengan melakukan pembelian tiket, pembeli menyetujui pengumpulan, penggunaan, dan perlindungan data pribadinya oleh panitia secara terbatas untuk keperluan verifikasi, administrasi, dan operasional acara, sesuai dengan peraturan perundang-undangan yang berlaku.</li>
+                <li>Peserta dianggap telah memberikan persetujuan atas pengambilan foto, video, dan rekaman audio selama acara berlangsung, yang dapat digunakan oleh panitia maupun promotor untuk keperluan dokumentasi, publikasi, dan promosi tanpa adanya kompensasi tambahan.</li>
+                <li>Peserta wajib mematuhi seluruh arahan petugas keamanan, termasuk prosedur evakuasi dalam situasi darurat. Panitia berhak mengeluarkan peserta yang terbukti mengganggu ketertiban, keamanan, dan keselamatan umum dari area venue tanpa penggantian biaya tiket.</li>
+            </ol>
+            <div class="agreement-box">
+                SAYA TELAH MEMBACA DAN MEMAHAMI SYARAT DAN KETENTUAN PEMBELIAN DAN PENGGUNAAN TIKET DI ATAS. DAN JIKA ADA PERUBAHAN ATURAN PROMOTOR, AKAN SEGERA DIINFORMASIKAN DI AKUN MEDIA SOSIAL PROMOTOR.<br><br>
+                DAN SAYA MEMBERIKAN PERSETUJUAN SAYA UNTUK DIKONTRAKKAN SECARA HUKUM DENGAN SYARAT DAN KETENTUAN INI.
+            </div>
+        </section>
+
+        <section id="fasilitas" class="content-section">
+            <h2>Fasilitas Event</h2>
+            <div class="facilities-grid">
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                    </div>
+                    <span>Food Court</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <span>Medis</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V10c0-3.31 2.69-6 6-6s6 2.69 6 6v11"/><path d="M9 21v-4a3 3 0 0 1 6 0v4"/></svg>
+                    </div>
+                    <span>Musholla</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                    </div>
+                    <span>Photo Booth</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10v6a5 5 0 0 1-10 0V2z"/><path d="M5 8a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3"/><path d="M19 8a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3"/><path d="M12 17v4"/></svg>
+                    </div>
+                    <span>Toilet</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <span>Cloakroom</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                    </div>
+                    <span>Informasi</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.14a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.35-2.23z"/></svg>
+                    </div>
+                    <span>Merchandise</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm14 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M1 13l1.5-5h15L19 13M1 13h18M1 13v4h2M19 13v4h2"/></svg>
+                    </div>
+                    <span>Area Parkir</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="11" width="20" height="5" rx="2"/><line x1="17" y1="11" x2="17" y2="16"/><path d="M20 8c0-1.5-1-2-1-2M17 8c0-1.5-1-2-1-2"/></svg>
+                    </div>
+                    <span>Area Merokok</span>
+                </div>
+                <div class="facility-item">
+                    <div class="facility-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                    </div>
+                    <span>Water Station</span>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer-section">
+            <img src="logo.png" alt="Buzz Youth Fest" class="footer-logo" loading="lazy" decoding="async">
+            <div class="footer-brand">ETATIX</div>
+            <div class="footer-domain">buzzouthfest.com</div>
+            <p>Platform Tiket Acara & Konser Terpercaya</p>
+            <div class="footer-contact">
+                <a href="tel:+628217003017">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +62 821-7003-017
+                </a>
+                <a href="mailto:cs@buzzouthfest.com">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    cs@buzzouthfest.com
+                </a>
+            </div>
+            <div class="footer-copyright">© 2027 Buzz Youth Fest. Informasi berdasarkan materi acara.</div>
+        </footer>
+
+    </main>
+
+</div>
+
+<div class="sticky">
+    <div class="ticket-box">
+        <div class="price-info">
+            <div class="price-label">Harga tiket mulai dari</div>
+            <div class="price">Rp300.000</div>
+        </div>
+        <button type="button" class="buy-btn" id="buyBtn">Beli Tiket</button>
+    </div>
+</div>
+
+<!-- 🆕 Lightbox zoom untuk layout.jpg (accessible: Esc / klik luar / tombol tutup) -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau layout venue" aria-hidden="true">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Tutup pratinjau">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <img src="" alt="" id="lbImage">
+    <div class="lb-hint">Ketuk area gelap atau tekan ESC untuk menutup</div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  const sections = Array.from(document.querySelectorAll('.content-section'));
+  const tabs = Array.from(document.querySelectorAll('.tab'));
+  const buyBtn = document.getElementById('buyBtn');
+  const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+
+  const setActiveTab = id => {
+    tabs.forEach(tab => {
+      const active = tab.getAttribute('href') === `#${id}`;
+      tab.classList.toggle('active', active);
+      if (active) tab.setAttribute('aria-current', 'location');
+      else tab.removeAttribute('aria-current');
+    });
+  };
+
+  // Reveal content progressively; fall back cleanly when IntersectionObserver is unavailable.
+  const revealEls = Array.from(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
+    revealEls.forEach(el => revealObserver.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+
+  const updateFromHash = () => {
+    const id = window.location.hash.slice(1);
+    if (id && sections.some(section => section.id === id)) setActiveTab(id);
+  };
+
+  // ⚡ Tab-spy akurat: melacak rasio visibilitas SEMUA section, bukan hanya event batch.
+  if ('IntersectionObserver' in window && sections.length) {
+    const ratios = new Map();
+    const sectionObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        ratios.set(entry.target, entry.isIntersecting ? entry.intersectionRatio : 0);
+      });
+      let best = null, bestVal = 0;
+      ratios.forEach((val, el) => {
+        if (val > bestVal) { bestVal = val; best = el; }
+      });
+      if (best) setActiveTab(best.id);
+    }, { rootMargin: '-130px 0px -60% 0px', threshold: [0, 0.1, 0.25, 0.5, 0.75, 1] });
+
+    sections.forEach(section => sectionObserver.observe(section));
+  }
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', event => {
+      const href = tab.getAttribute('href');
+      if (!href || href === '#') return;
+      const target = document.querySelector(href);
+      if (!target) return;
+
+      event.preventDefault();
+      setActiveTab(target.id);
+      target.scrollIntoView({
+        behavior: reduceMotion ? 'auto' : 'smooth',
+        block: 'start'
+      });
+      if (window.history?.replaceState) window.history.replaceState(null, '', href);
+    });
+  });
+
+  // Placeholder social links should not jump the page to the top.
+  document.querySelectorAll('a[href="#"]').forEach(link => {
+    link.addEventListener('click', event => event.preventDefault());
+  });
+
+  window.addEventListener('hashchange', updateFromHash, { passive: true });
+  updateFromHash();
+
+  // 🆕 Lightbox layout.jpg — menerapkan janji cursor:zoom-in.
+  const lightbox = document.getElementById('lightbox');
+  const lbImage = document.getElementById('lbImage');
+  const lbClose = document.getElementById('lbClose');
+  const layoutTrigger = document.getElementById('layoutTrigger');
+  const layoutImg = layoutTrigger?.querySelector('.layout-img');
+  let lbReturnFocus = null;
+
+  const openLightbox = () => {
+    if (!lightbox || !layoutImg) return;
+    lbReturnFocus = document.activeElement;
+    lbImage.src = layoutImg.currentSrc || layoutImg.src;
+    lbImage.alt = layoutImg.alt || 'Layout Venue Buzz Youth Fest';
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('lb-lock');
+    if (lbClose) lbClose.focus();
+  };
+
+  const closeLightbox = () => {
+    if (!lightbox) return;
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('lb-lock');
+    if (lbReturnFocus && typeof lbReturnFocus.focus === 'function') lbReturnFocus.focus();
+  };
+
+  if (lightbox && layoutTrigger && layoutImg && lbClose) {
+    layoutTrigger.addEventListener('click', openLightbox);
+    layoutTrigger.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openLightbox();
+      }
+    });
+    lbClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+  }
+
+  // Ticket CTA: preserve the existing checkout flow.
+  if (buyBtn) {
+    buyBtn.addEventListener('click', () => {
+      if (buyBtn.dataset.busy === '1') return;
+      buyBtn.dataset.busy = '1';
+      buyBtn.disabled = true;
+      window.location.assign('tiket.html');
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
